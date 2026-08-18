@@ -1,1 +1,14 @@
 /*  your css code here. If applicable */
+.box {
+	background-color:#f5f5f5;
+	padding:10px;
+}
+.para {
+	border:1px;
+	background-color:white;
+	padding:0px;
+}
+.auth {
+	text-align: right;
+	font-style:italic;
+}
